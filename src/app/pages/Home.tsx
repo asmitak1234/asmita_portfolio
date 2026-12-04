@@ -101,7 +101,7 @@ export function Home() {
     <div className="w-full relative overflow-x-hidden bg-gradient-to-br from-violet-50/40 via-slate-50 to-teal-50/40 dark:from-slate-950 dark:via-slate-950 dark:to-slate-950 transition-colors duration-300">
       
       {/* Hero/About Section */}
-      <section id="about" className="pt-12 pb-10 md:pt-32 md:pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
+      <section id="about" className="pt-8 pb-8 md:pt-24 md:pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
         <motion.div 
           animate={{ y: [0, -20, 0], rotate: [0, 5, 0] }} 
           transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
@@ -190,7 +190,7 @@ export function Home() {
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className="py-12 md:py-24 relative overflow-hidden">
+      <section id="skills" className="py-7 md:py-20 relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.4] dark:opacity-[1] bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]"></div>
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
@@ -264,7 +264,7 @@ export function Home() {
       </section>
 
       {/* Experience Section */}
-      <section id="experience" className="py-12 md:py-24 relative overflow-hidden">
+      <section id="experience" className="py-7 md:py-20 relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.05] dark:opacity-10 bg-[linear-gradient(135deg,#808080_25%,transparent_25%),linear-gradient(225deg,#808080_25%,transparent_25%),linear-gradient(45deg,#808080_25%,transparent_25%),linear-gradient(315deg,#808080_25%,transparent_25%)] bg-[length:40px_40px] bg-[position:20px_0,20px_0,0_0,0_0]"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
           
@@ -275,7 +275,7 @@ export function Home() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
+          <div className="grid md:grid-cols-[1.25fr_0.75fr] gap-8 lg:gap-12 items-center">
             
             {/* The Asset - Now Order 1 on Mobile, Order 2 on Desktop */}
             <motion.div 
@@ -294,25 +294,35 @@ export function Home() {
               </div>
             </motion.div>
 
-            {/* Core Content - Now Order 2 on Mobile, Order 1 on Desktop */}
+            {/* Core Content - Order 2 on Mobile, Order 1 on Desktop */}
             <motion.div 
               initial={{ opacity: 0, x: -50 }} 
               whileInView={{ opacity: 1, x: 0 }} 
               viewport={{ once: false, amount: 0.2 }}
               transition={{ duration: 0.6 }}
-              className="order-2 md:order-1 w-full"
+              className="order-2 md:order-1 w-full min-w-0"
             >
               {/* DESKTOP ONLY HEADER */}
               <div className="hidden md:block mb-8">
-                <h2 className="font-['Space_Grotesk'] text-[clamp(1.75rem,5vw,2.5rem)] font-bold flex flex-wrap items-center justify-start gap-3 text-slate-900 dark:text-white break-words px-2 w-full">
-                  <Briefcase className="text-violet-500 shrink-0 w-12 h-12" /> Professional <span className="text-violet-600 dark:text-violet-400">Experience</span>
+                <h2 className="font-['Space_Grotesk'] text-[clamp(1.75rem,3.6vw,2.5rem)] font-bold flex items-center justify-start gap-3 text-slate-900 dark:text-white whitespace-nowrap px-2">
+                  <Briefcase className="text-violet-500 shrink-0 w-10 h-10 lg:w-12 lg:h-12" /> Professional <span className="text-violet-600 dark:text-violet-400">Experience</span>
                 </h2>
               </div>
               
-              <div className="space-y-6">
+              <div className="space-y-5 mb-3">
                 {[
-                  { role: "Full Stack Development Intern", company: "GenZ EducateWing", period: "July,2025 - September, 2025", desc: "Made 2 impactful, scalable and real world project that works on the foundation of helping people who are deserving." },
-                  { role: "Front-End Development Intern", company: "Coding Raja Technologies", period: "July, 2024 - September,2025", desc: "Developed 2 Entertaining new idea projects that help people find joy in their daily life cycle." }
+                  {
+                    role: "Full Stack Web Development Intern",
+                    company: "GenZ EducateWing",
+                    period: "July,2025 - September, 2025",
+                    desc: "Independently built two responsive full-stack web applications using React.js, Django, and MySQL with multi-user authentication and full CRUD workflows: 'E-Krisshak', connecting landowners with district farmers across India for fair crop pricing and appointment details, and 'LineUp', an intuitive task manager for organizing daily schedules by status and time."
+                  },
+                  {
+                    role: "Front-End Web Development Intern",
+                    company: "Coding Raja Technologies",
+                    period: "June, 2024 - July, 2024",
+                    desc: "Developed two responsive, user-centric web applications designed to simplify everyday tasks and elevate daily routines: 'EasyResumes', a free React.js resume builder with customizable templates and instant downloads, and 'Musicana', an interactive music player supporting custom track uploads, built-in songs, and full playback controls."
+                  }
                 ].map((job, i) => (
                   <motion.div 
                     initial={{ opacity: 0, y: 30 }}
@@ -321,7 +331,7 @@ export function Home() {
                     transition={{ delay: i * 0.2, type: "spring" }}
                     whileHover={{ x: 10, scale: 1.02 }}
                     key={i} 
-                    className="p-5 sm:p-6 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm rounded-2xl sm:rounded-[2rem] border border-slate-200/50 dark:border-slate-700/50 transition-all shadow-sm hover:shadow-md max-w-full overflow-hidden"
+                    className="p-5 sm:p-6 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm rounded-2xl sm:rounded-[2rem] border border-slate-200/50 dark:border-slate-700/50 transition-shadow duration-300 shadow-sm hover:shadow-xl hover:shadow-violet-600/20 dark:hover:shadow-violet-400/20 max-w-full overflow-hidden"
                   >
                     <h3 className="text-xl font-bold text-slate-900 dark:text-white break-words">{job.role}</h3>
                     <div className="text-violet-600 dark:text-violet-400 font-bold text-sm mb-3 mt-1 break-words">{job.company} &bull; {job.period}</div>
@@ -336,7 +346,7 @@ export function Home() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-12 md:py-24 pb-1 relative overflow-hidden">
+      <section id="projects" className="py-7 md:py-20 pb-1 relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.05] dark:opacity-[0.05]" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(128,128,128,1) 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
         <div className="absolute right-0 top-1/2 -translate-y-1/2 w-64 h-full border-l-[40px] border-dotted border-violet-500/10 pointer-events-none"></div>
 
@@ -398,7 +408,7 @@ export function Home() {
       </section>
 
       {/* Education & Resume Section */}
-      <section id="education" className="py-12 md:py-24 relative overflow-hidden">
+      <section id="education" className="py-6 md:py-18 relative overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(45deg,#80808008_1px,transparent_1px),linear-gradient(-45deg,#80808008_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -470,8 +480,8 @@ export function Home() {
                     year: "2022-2025",
                     scoreLabel: "CGPA (Out of 10)",
                     score: "8.9",
-                    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png",
-                    siteUrl: "#"
+                    logo: "https://en.wikipedia.org/wiki/File:Ranchi_University_logo.png#/media/File:Ranchi_University_logo.png",
+                    siteUrl: "https://ranchiuniversity.ac.in/"
                   },
                   {
                     degree: "Intermediate - 12th",
@@ -480,7 +490,7 @@ export function Home() {
                     scoreLabel: "PERCENTAGE (Out of 100)",
                     score: "89.6%",
                     logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png",
-                    siteUrl: "#"
+                    siteUrl: "https://bdpublicschool.org.in/about.aspx"
                   }
                 ].map((edu, i) => (
                   <motion.div 
@@ -560,7 +570,7 @@ export function Home() {
       </section>
 
       {/* Certifications Section */}
-      <section id="certifications" className="py-12 md:py-24 pb-1 relative overflow-hidden">
+      <section id="certifications" className="py-8 md:py-20 pb-1 relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(#80808015_1px,transparent_1px)] bg-[size:20px_20px] opacity-[0.4] dark:opacity-[1]"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
           <motion.div 
@@ -640,7 +650,7 @@ export function Home() {
       </section>
 
       {/* Hobbies Section */}
-      <section id="hobbies" className="py-12 md:py-24 relative overflow-hidden border-y border-slate-200/50 dark:border-slate-800/50">
+      <section id="hobbies" className="py-7 md:py-20 relative overflow-hidden border-y border-slate-200/50 dark:border-slate-800/50">
         <div className="absolute inset-0 opacity-[0.05] dark:opacity-[0.05]" style={{ backgroundImage: 'radial-gradient(circle at 10px 10px, rgba(128,128,128,1) 1px, transparent 0)', backgroundSize: '40px 40px' }}></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
@@ -691,7 +701,7 @@ export function Home() {
 
 
       {/* Reviews Section */}
-      <section id="reviews" className="py-12 md:py-24 relative overflow-hidden">
+      <section id="reviews" className="py-7 md:py-20 relative overflow-hidden">
         <Toaster position="bottom-right" />
         
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-sky-500/10 via-transparent to-transparent pointer-events-none"></div>
@@ -827,7 +837,7 @@ export function Home() {
       </div>
 
       {/* Contact Section - Warm Message + Photo Blob Grid */}
-      <section id="contact" className="py-12 md:py-24 bg-slate-900 dark:bg-slate-950 text-white relative overflow-hidden">
+      <section id="contact" className="pb-6 md:py-20 bg-slate-900 dark:bg-slate-950 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-violet-500 via-transparent to-transparent pointer-events-none" />
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:64px_64px]"></div>
         
