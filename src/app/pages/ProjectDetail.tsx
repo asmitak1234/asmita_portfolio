@@ -1,4 +1,4 @@
-import { ArrowLeft, ExternalLink, Sparkles, MoveRight } from "lucide-react";
+import { ArrowLeft, ExternalLink, Sparkles, MoveRight, Wrench } from "lucide-react";
 import { FaGithub } from 'react-icons/fa';
 import { Link, useParams } from "react-router-dom";
 import { motion } from "motion/react";
@@ -57,12 +57,22 @@ export function ProjectDetail() {
           viewport={{ once: false, amount: 0.1 }}
           transition={{ duration: 0.8, type: "spring", bounce: 0.3 }}
         >
-          {/* Main Hero Mockup Container - Made totally transparent placeholder */}
-          <div className="w-full aspect-video sm:aspect-[21/9] flex items-center justify-center overflow-hidden mb-12 sm:mb-16 relative group">
-             {/* Subtle dashed outline for placeholder, seamlessly embeds images without card styling */}
-             <div className="absolute inset-0 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-[2rem] sm:rounded-[3rem] group-hover:border-violet-400 transition-colors" />
-             <div className="text-slate-400 font-bold tracking-wide z-10 text-xl text-center px-4">[ Feature Image / Project Mockup Placeholder ]</div>
-             {/* Actual image would go here: <img src="..." className="w-full h-full object-contain" /> */}
+          {/* Main Hero Mockup Container */}
+          <div className="w-full aspect-video sm:aspect-[21/9] flex items-center justify-center overflow-hidden mb-12 sm:mb-16 relative group rounded-[2rem] sm:rounded-[3rem]">
+            {project.featureImageUrl ? (
+              <img 
+                src={project.featureImageUrl} 
+                alt={`${project.title} preview`} 
+                className="w-full h-full object-cover shadow-xl" 
+              />
+            ) : (
+              <>
+                <div className="absolute inset-0 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-[2rem] sm:rounded-[3rem] group-hover:border-violet-400 transition-colors" />
+                <div className="text-slate-400 font-bold tracking-wide z-10 text-xl text-center px-4">
+                  [ Feature Image / Project Mockup Placeholder ]
+                </div>
+              </>
+            )}
           </div>
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl p-6 sm:p-8 md:p-12 rounded-[2.5rem] shadow-xl border border-slate-200/60 dark:border-slate-800">
@@ -89,22 +99,30 @@ export function ProjectDetail() {
             </div>
 
             <div className="flex flex-wrap gap-4 shrink-0 mt-2 lg:mt-0 w-full lg:w-auto">
-              <motion.a 
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                href="#" 
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-4 bg-violet-600 hover:bg-violet-700 text-white font-bold rounded-2xl transition-colors shadow-lg shadow-violet-600/20 whitespace-nowrap"
-              >
-                <ExternalLink size={20} /> Live Demo
-              </motion.a>
-              <motion.a 
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                href="#" 
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-4 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-bold rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm transition-colors whitespace-nowrap"
-              >
-                <FaGithub size={20} /> Code
-              </motion.a>
+              {project.liveUrl && (
+                <motion.a 
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-4 bg-violet-600 hover:bg-violet-700 text-white font-bold rounded-2xl transition-colors shadow-lg shadow-violet-600/20 whitespace-nowrap"
+                >
+                  <ExternalLink size={20} /> Live Demo
+                </motion.a>
+              )}
+              {project.githubUrl && (
+                <motion.a 
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-4 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-bold rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm transition-colors whitespace-nowrap"
+                >
+                  <FaGithub size={20} /> Code
+                </motion.a>
+              )}
             </div>
           </div>
 
@@ -135,7 +153,9 @@ export function ProjectDetail() {
               className="space-y-6 sm:space-y-8"
             >
               <div className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl p-6 sm:p-8 rounded-[2.5rem] shadow-xl border border-slate-200/60 dark:border-slate-800">
-                <h3 className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold mb-6 text-slate-900 dark:text-white break-words">Tools & Tech</h3>
+                <h3 className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold mb-6 text-slate-900 dark:text-white flex items-center gap-3 break-words">
+                  <Wrench className="text-teal-500 shrink-0" /> Tools & Tech
+                </h3>
                 <div className="flex flex-wrap gap-3">
                   {project.techs.map((tech: any) => (
                     <motion.div 

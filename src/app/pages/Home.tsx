@@ -386,8 +386,18 @@ export function Home() {
                 className="w-[70vw] sm:w-[340px] snap-center bg-white dark:bg-slate-800 rounded-[1.5rem] sm:rounded-[2rem] border border-slate-200/50 dark:border-slate-700/50 overflow-hidden shadow-xl flex flex-col group flex-shrink-0"              
                 >
                 <div className="aspect-[4/3] bg-slate-100 dark:bg-slate-700 relative overflow-hidden flex items-center justify-center">
-                   <div className="text-slate-400 font-medium text-sm z-10">[ Thumbnail for {project.title} ]</div>
-                   <div className="absolute inset-0 bg-gradient-to-t from-violet-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  {project.logoUrl ? (
+                    <img 
+                      src={project.logoUrl} 
+                      alt={`${project.title} thumbnail`} 
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                    />
+                  ) : (
+                    <div className="text-slate-400 font-medium text-sm z-10 px-4 text-center">
+                      [ Thumbnail for {project.title} ]
+                    </div>
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-violet-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                 </div>
                 <div className="p-6 sm:p-8 flex-grow flex flex-col relative bg-white dark:bg-slate-800">
                   <h3 className="font-['Space_Grotesk'] text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors break-words">{project.title}</h3>
@@ -480,7 +490,7 @@ export function Home() {
                     year: "2022-2025",
                     scoreLabel: "CGPA (Out of 10)",
                     score: "8.9",
-                    logo: "https://en.wikipedia.org/wiki/File:Ranchi_University_logo.png#/media/File:Ranchi_University_logo.png",
+                    logo: "/logo/RUlogo.png",
                     siteUrl: "https://ranchiuniversity.ac.in/"
                   },
                   {
@@ -489,7 +499,7 @@ export function Home() {
                     year: "2022",
                     scoreLabel: "PERCENTAGE (Out of 100)",
                     score: "89.6%",
-                    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png",
+                    logo: "/logo/BDPSlogo.jpg",
                     siteUrl: "https://bdpublicschool.org.in/about.aspx"
                   }
                 ].map((edu, i) => (
@@ -510,7 +520,11 @@ export function Home() {
                       
                       {/* Logo Container */}
                       <div className="absolute -top-8 sm:-top-10 left-6 sm:left-8 w-16 h-16 sm:w-20 sm:h-20 bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 shadow-sm rounded-[1.25rem] flex items-center justify-center z-30 group-hover:border-rose-400 group-hover:shadow-md transition-all duration-300 overflow-hidden">
-                        <img src={edu.logo} alt={`${edu.school} Logo`} className="w-10 h-10 sm:w-12 sm:h-12 object-contain filter grayscale opacity-80 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-300 drop-shadow-sm" />
+                        <img 
+                          src={edu.logo} 
+                          alt={`${edu.school} Logo`} 
+                          className="w-full h-full object-cover filter grayscale opacity-80 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-300" 
+                        />
                       </div>
 
                       {/* Card Content Structure */}
@@ -555,7 +569,7 @@ export function Home() {
                 <motion.a 
                   whileHover={{ scale: 1.03}}
                   whileTap={{ scale: 0.98 }}
-                  href="/resume.pdf" 
+                  href="/AsmitaKumariResume.pdf" 
                   download="AsmitaKumari_Resume.pdf"
                   className="group relative overflow-hidden inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-base font-bold rounded-xl sm:rounded-2xl shadow-xl border border-transparent transition-all max-w-full text-center"
                 >

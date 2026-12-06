@@ -101,3 +101,5 @@ make files
 install dpendencies by "npm i ..."
 
 run by "npm run dev"
+
+To Open in VS Code: CTRL+SHIFT+P > Browser > link
