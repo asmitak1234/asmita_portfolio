@@ -11,6 +11,14 @@ import toast, { Toaster } from "react-hot-toast";
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import {PROJECTS} from "../data/projects";
+import { Lottie } from "lottie-react";
+import Wave from "../../assets/animations/Wave.json";
+import Skills from "../../assets/animations/Skills.json";
+import Experience from "../../assets/animations/Experience.json";
+import Education from "../../assets/animations/Education.json";
+import Draw from "../../assets/animations/Draw.json";
+import Musics from "../../assets/animations/Musics.json";
+import Nature from "../../assets/animations/Nature.json";
 
 const ROLES = ["Full Stack Developer", "UI/UX Enthusiast", "Problem Solver", "Software Engineer"];
 
@@ -172,18 +180,27 @@ export function Home() {
           </motion.div>
           
           <motion.div
-            className="flex justify-center md:justify-end relative"
+            className="flex justify-center md:justify-end relative w-full"
             initial={{ opacity: 0, scale: 0.5, rotate: 10 }}
             whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
             viewport={{ once: false, amount: 0.2 }}
             transition={{ duration: 0.8, delay: 0.1, type: "spring" }}
           >
             {/* Transparent placeholder perfectly embedded */}
-            <div className="w-full max-w-sm sm:max-w-md aspect-square flex items-center justify-center relative overflow-hidden group bg-transparent">
+            {/* <div className="w-full max-w-sm sm:max-w-md aspect-square flex items-center justify-center relative overflow-hidden group bg-transparent">
               <div className="absolute inset-0 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-[3rem] group-hover:border-violet-400 transition-colors" />
               <div className="px-4 text-center text-sm text-slate-500 font-semibold tracking-wide">
                 [ Placeholder: Transparent Animated Dev GIF ]
               </div>
+            </div> */}
+            {/* Transparent Lottie animation seamlessly embedded */}
+            <div className="w-full max-w-md sm:max-w-lg md:max-w-full aspect-square flex items-center justify-center relative bg-transparent">
+              <Lottie 
+                src={Wave} 
+                autoplay 
+                loop 
+                className="w-full h-full scale-110 lg:scale-125"
+              />
             </div>
           </motion.div>
         </div>
@@ -207,7 +224,7 @@ export function Home() {
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
             {/* Transparent embedded placeholder - Now Order 1 on Mobile */}
-            <motion.div 
+            {/* <motion.div 
               initial={{ opacity: 0, x: -100 }} 
               whileInView={{ opacity: 1, x: 0 }} 
               viewport={{ once: false, amount: 0.3 }}
@@ -219,6 +236,24 @@ export function Home() {
                  <div className="text-slate-400 dark:text-slate-500 font-medium text-sm text-center px-4 relative z-10">
                   [ Placeholder: Transparent "Coding Construction" Animation ]
                  </div>
+              </div>
+            </motion.div> */}
+
+            {/* Transparent Lottie animation - Now Order 1 on Mobile */}
+            <motion.div 
+              initial={{ opacity: 0, x: -100 }} 
+              whileInView={{ opacity: 1, x: 0 }} 
+              viewport={{ once: false, amount: 0.3 }}
+              transition={{ duration: 0.8, type: "spring", bounce: 0.3 }}
+              className="order-1 md:order-1 flex justify-center md:justify-start relative w-full"
+            >
+              <div className="w-full max-w-lg md:max-w-full h-78 sm:h-84 md:h-[30rem] lg:h-[32rem] flex items-center justify-center relative bg-transparent">
+                <Lottie 
+                  src={Skills} 
+                  autoplay 
+                  loop 
+                  className="w-full h-full scale-115"
+                />
               </div>
             </motion.div>
 
@@ -286,11 +321,19 @@ export function Home() {
               className="order-1 md:order-2 flex justify-center md:justify-end w-full"
             >
               {/* Transparent placeholder perfectly embedded */}
-              <div className="w-full max-w-sm aspect-[4/3] flex items-center justify-center relative overflow-hidden group bg-transparent">
+              {/* <div className="w-full max-w-sm aspect-[4/3] flex items-center justify-center relative overflow-hidden group bg-transparent">
                  <div className="absolute inset-0 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-[2.5rem] group-hover:border-violet-400 transition-colors" />
                  <div className="text-slate-400 dark:text-slate-500 font-medium text-sm text-center px-4 relative z-10">
                   [ Placeholder: Transparent Experience GIF ]
                  </div>
+              </div> */}
+              <div className="w-full max-w-md md:max-w-full h-72 sm:h-80 md:h-[24rem] flex items-center justify-center relative bg-transparent">
+                <Lottie 
+                  src={Experience} 
+                  autoplay 
+                  loop 
+                  className="w-full h-full scale-110"
+                />
               </div>
             </motion.div>
 
@@ -432,7 +475,7 @@ export function Home() {
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center w-full min-w-0">
           
-            {/* Transparent placeholder perfectly embedded - Order 1 on Mobile */}
+            {/* Transparent Lottie animation - Order 1 on Mobile */}
             <motion.div 
               initial={{ opacity: 0, x: -100, scale: 0.8 }} 
               whileInView={{ opacity: 1, x: 0, scale: 1 }} 
@@ -440,11 +483,13 @@ export function Home() {
               transition={{ duration: 0.7, type: "spring" }}
               className="order-1 md:order-1 flex justify-center md:justify-start w-full min-w-0 overflow-visible"
             >
-              <div className="w-full max-w-[280px] sm:max-w-sm aspect-[4/3] flex items-center justify-center relative overflow-hidden group bg-transparent mx-auto md:mx-0">
-                  <div className="absolute inset-0 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-[2.5rem] group-hover:border-rose-400 transition-colors" />
-                  <div className="text-slate-400 dark:text-slate-500 font-medium text-xs sm:text-sm text-center px-4 relative z-10 break-words">
-                  [ Placeholder: Transparent Education GIF ]
-                  </div>
+              <div className="w-full max-w-xl md:max-w-full h-80 sm:h-96 md:h-[31rem] lg:h-[34rem] flex items-center justify-center relative bg-transparent mx-auto md:mx-0">
+                <Lottie 
+                  src={Education} 
+                  autoplay 
+                  loop 
+                  className="w-full h-full scale-125"
+                />
               </div>
             </motion.div>
             
@@ -681,9 +726,36 @@ export function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-5xl mx-auto w-full px-4 sm:px-0">
             {[
-              { title: "Traditional Drawing", icon: Palette, color: "text-rose-500", bg: "bg-rose-100 dark:bg-rose-900/30", placeholder: "Drawing Photo/GIF" },
-              { title: "Music Vibes", icon: Music, color: "text-sky-500", bg: "bg-sky-100 dark:bg-sky-900/30", placeholder: "Music Photo/GIF" },
-              { title: "Nature Walks", icon: Leaf, color: "text-green-500", bg: "bg-green-100 dark:bg-green-900/30", placeholder: "Nature Photo/GIF" }
+              {
+                title: "Drawing Heals",
+                icon: Palette,
+                color: "text-rose-500",
+                bg: "bg-rose-100 dark:bg-rose-900/30",
+                glow: "bg-rose-400/15 group-hover:bg-rose-400/25",
+                shadow: "shadow-[0_12px_32px_-10px_rgba(244,63,94,0.22)] hover:shadow-[0_24px_48px_-12px_rgba(244,63,94,0.42)] dark:shadow-[0_12px_32px_-10px_rgba(244,63,94,0.25)] dark:hover:shadow-[0_24px_52px_-10px_rgba(251,113,133,0.45)] hover:border-rose-300/80 dark:hover:border-rose-500/50",
+                placeholder: "Drawing",
+                animation: Draw
+              },
+              {
+                title: "Music Vibes",
+                icon: Music,
+                color: "text-sky-500",
+                bg: "bg-sky-100 dark:bg-sky-900/30",
+                glow: "bg-sky-400/15 group-hover:bg-sky-400/25",
+                shadow: "shadow-[0_12px_32px_-10px_rgba(14,165,233,0.22)] hover:shadow-[0_24px_48px_-12px_rgba(14,165,233,0.42)] dark:shadow-[0_12px_32px_-10px_rgba(14,165,233,0.25)] dark:hover:shadow-[0_24px_52px_-10px_rgba(56,189,248,0.45)] hover:border-sky-300/80 dark:hover:border-sky-500/50",
+                placeholder: "Music",
+                animation: Musics
+              },
+              {
+                title: "Nature Walks",
+                icon: Leaf,
+                color: "text-green-500",
+                bg: "bg-green-100 dark:bg-green-900/30",
+                glow: "bg-green-400/15 group-hover:bg-green-400/25",
+                shadow: "shadow-[0_12px_32px_-10px_rgba(34,197,94,0.22)] hover:shadow-[0_24px_48px_-12px_rgba(34,197,94,0.42)] dark:shadow-[0_12px_32px_-10px_rgba(34,197,94,0.25)] dark:hover:shadow-[0_24px_52px_-10px_rgba(74,222,128,0.45)] hover:border-green-300/80 dark:hover:border-green-500/50",
+                placeholder: "Nature",
+                animation: Nature
+              }
             ].map((hobby, i) => (
               <motion.div
                 initial={{ opacity: 0, y: 50 }}
@@ -692,14 +764,28 @@ export function Home() {
                 transition={{ delay: i * 0.2, type: "spring" }}
                 whileHover={{ y: -10, scale: 1.02 }}
                 key={i}
-                className="group relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-200/50 dark:border-slate-700/50 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm mx-auto w-full max-w-[280px] sm:max-w-[320px] lg:max-w-full"
+                className={`group relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200/60 dark:border-slate-700/60 bg-white/85 dark:bg-slate-800/85 backdrop-blur-md transition-all duration-300 mx-auto w-full max-w-[280px] sm:max-w-[320px] lg:max-w-full ${hobby.shadow}`}
               >
-                {/* Transparent placeholder perfectly embedded */}
-                <div className="aspect-square sm:aspect-[4/3] flex items-center justify-center relative overflow-hidden bg-transparent p-4">
-                   <div className="absolute inset-4 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-2xl group-hover:border-rose-400 transition-colors" />
-                   <div className="text-slate-400 text-sm font-medium z-10 text-center break-words">[ {hobby.placeholder} ]</div>
-                </div>
-                <div className="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-white via-white/90 to-transparent dark:from-slate-900 dark:via-slate-900/90 z-30 pt-12">
+                {/* Soft ambient spotlight behind artwork */}
+                <div className={`pointer-events-none absolute -top-10 left-1/2 -translate-x-1/2 w-44 h-44 rounded-full blur-2xl transition-colors duration-300 ${hobby.glow}`} />
+
+                {hobby.animation ? (
+                  <div className="aspect-square sm:aspect-[4/3] flex items-center justify-center relative overflow-hidden bg-transparent p-4 pb-16 z-10">
+                    <Lottie 
+                      src={hobby.animation} 
+                      autoplay 
+                      loop 
+                      className="w-full h-full scale-110"
+                    />
+                  </div>
+                ) : (
+                  <div className="aspect-square sm:aspect-[4/3] flex items-center justify-center relative overflow-hidden bg-transparent p-4 z-10">
+                    <div className="absolute inset-4 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-2xl group-hover:border-current transition-colors opacity-70" />
+                    <div className="text-slate-400 text-sm font-medium z-10 text-center break-words">[ {hobby.placeholder} ]</div>
+                  </div>
+                )}
+
+                <div className="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-white via-white/95 to-transparent dark:from-slate-900 dark:via-slate-900/95 z-30 pt-12">
                   <div className="flex items-center gap-3">
                     <div className={`p-3 rounded-xl ${hobby.bg} shadow-sm group-hover:scale-110 transition-transform shrink-0`}>
                       <hobby.icon className={hobby.color} size={24} />
