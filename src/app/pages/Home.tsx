@@ -2,8 +2,8 @@ import { motion, AnimatePresence } from "motion/react";
 import { 
   ArrowRight, Download, Mail, MapPin, 
   Sparkles, MoveRight, GraduationCap, Award, ExternalLink, 
-  MessageSquare, Star, Send, Briefcase, FolderGit2, Palette, Music, Leaf,
-} from "lucide-react"; // Terminal, Zap, Gem, Atom, Orbit, Wand2, Stars, ImagePlus, UserCircle
+  MessageSquare, Star, Send, Briefcase, FolderGit2, Music, Leaf, Wand2, Feather
+} from "lucide-react"; // Compass, Heart, Coffee, Sun, Palette, Terminal, Zap, Gem, Atom, Orbit, Stars, ImagePlus, UserCircle
 import {FaGithub, FaLinkedin} from 'react-icons/fa';
 import { db } from "../../firebase"; // This points to the firebase.js file
 import { collection, addDoc, query, orderBy, onSnapshot, serverTimestamp } from "firebase/firestore";
@@ -105,6 +105,10 @@ export function Home() {
     }
   };
 
+  const palettePattern = `url("data:image/svg+xml,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none" stroke="#808080" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(30 30) rotate(-18) scale(1.6) translate(-12 -12)"><circle cx="13.5" cy="6.5" r="1.2" fill="#808080" stroke="none"/><circle cx="17.5" cy="10.5" r="1.2" fill="#808080" stroke="none"/><circle cx="8.5" cy="7.5" r="1.2" fill="#808080" stroke="none"/><circle cx="6.5" cy="12.5" r="1.2" fill="#808080" stroke="none"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></g><g transform="translate(90 90) rotate(18) scale(1.6) translate(-12 -12)"><circle cx="13.5" cy="6.5" r="1.2" fill="#808080" stroke="none"/><circle cx="17.5" cy="10.5" r="1.2" fill="#808080" stroke="none"/><circle cx="8.5" cy="7.5" r="1.2" fill="#808080" stroke="none"/><circle cx="6.5" cy="12.5" r="1.2" fill="#808080" stroke="none"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></g></svg>`
+  )}")`;
+
   return (
     <div className="w-full relative overflow-x-hidden bg-gradient-to-br from-violet-50/40 via-slate-50 to-teal-50/40 dark:from-slate-950 dark:via-slate-950 dark:to-slate-950 transition-colors duration-300">
       
@@ -113,12 +117,12 @@ export function Home() {
         <motion.div 
           animate={{ y: [0, -20, 0], rotate: [0, 5, 0] }} 
           transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-20 right-10 w-64 h-64 bg-violet-400/20 rounded-full blur-3xl pointer-events-none"
+          className="absolute top-20 right-10 w-64 h-64 bg-violet-600/50 dark:bg-violet-400/20 rounded-full blur-3xl pointer-events-none"
         />
         <motion.div 
           animate={{ y: [0, 30, 0], rotate: [0, -10, 0] }} 
           transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute bottom-10 left-10 w-72 h-72 bg-teal-400/20 rounded-full blur-3xl pointer-events-none"
+          className="absolute bottom-10 left-10 w-72 h-72 bg-teal-500/40 dark:bg-teal-400/20 rounded-full blur-3xl pointer-events-none"
         />
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -208,8 +212,8 @@ export function Home() {
 
       {/* Skills Section */}
       <section id="skills" className="py-7 md:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-[0.4] dark:opacity-[1] bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]"></div>
-        
+        <div className="absolute inset-0 opacity-[0.18] dark:opacity-[0.15] bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:80px_80px] pointer-events-none"></div>
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
           
           {/* MOBILE ONLY HEADER */}
@@ -284,7 +288,7 @@ export function Home() {
                     transition={{ delay: (i % 4) * 0.1, type: "spring", stiffness: 200 }}
                     whileHover={{ y: -8, scale: 1.05 }}
                     key={skill.name} 
-                    className={`flex flex-col items-center justify-center p-3 sm:p-4 rounded-2xl bg-white/90 dark:bg-slate-800/80 backdrop-blur-sm border border-slate-200/50 dark:border-slate-700/50 transition-all cursor-crosshair group ${skill.border} ${skill.shadow} hover:shadow-xl`}
+                    className={`flex flex-col items-center justify-center p-3 sm:p-4 rounded-2xl bg-slate-100/90 dark:bg-slate-800/80 backdrop-blur-sm border border-slate-300/60 dark:border-slate-700/50 transition-all cursor-crosshair group ${skill.border} ${skill.shadow} hover:shadow-xl`}
                   >
                      <div className={`w-8 h-8 sm:w-12 sm:h-12 flex items-center justify-center mb-2 sm:mb-3 group-hover:scale-110 transition-transform duration-300 drop-shadow-sm`}>
                        <img src={skill.iconUrl} alt={skill.name} className="w-full h-full object-contain" />
@@ -390,8 +394,8 @@ export function Home() {
 
       {/* Projects Section */}
       <section id="projects" className="py-7 md:py-20 pb-1 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-[0.05] dark:opacity-[0.05]" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(128,128,128,1) 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
-        <div className="absolute right-0 top-1/2 -translate-y-1/2 w-64 h-full border-l-[40px] border-dotted border-violet-500/10 pointer-events-none"></div>
+        <div className="absolute inset-0 opacity-[0.25] dark:opacity-[0.05] pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(128,128,128,1) 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
+        <div className="absolute right-0 top-1/2 -translate-y-1/2 w-64 h-full border-l-[40px] border-dotted border-violet-500/25 dark:border-violet-500/10 pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
           <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 gap-6 text-center md:text-left w-full px-2 sm:px-0">
@@ -462,7 +466,21 @@ export function Home() {
 
       {/* Education & Resume Section */}
       <section id="education" className="py-6 md:py-18 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[linear-gradient(45deg,#80808008_1px,transparent_1px),linear-gradient(-45deg,#80808008_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        <div
+          className="absolute inset-0 pointer-events-none opacity-[0.3] dark:opacity-[0.12] bg-[linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:100%_40px]"
+          style={{
+            maskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
+            WebkitMaskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
+          }}
+        />
+        <div
+          className="hidden sm:block absolute inset-y-0 sm:left-8 lg:left-16 w-[5px] border-x border-rose-500/50 dark:border-rose-400/20 pointer-events-none"
+          style={{
+            maskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
+            WebkitMaskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
+          }}
+        />
+        <div className="absolute top-1/2 -left-24 -translate-y-1/2 w-80 h-80 bg-rose-500/25 dark:bg-rose-500/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           
@@ -630,7 +648,23 @@ export function Home() {
 
       {/* Certifications Section */}
       <section id="certifications" className="py-8 md:py-20 pb-1 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(#80808015_1px,transparent_1px)] bg-[size:20px_20px] opacity-[0.4] dark:opacity-[1]"></div>
+        {/* Diagonal watermark lines */}
+        <div
+          className="absolute inset-0 pointer-events-none opacity-[0.25] dark:opacity-[0.09] bg-[repeating-linear-gradient(-45deg,transparent,transparent_47px,#808080_47px,#808080_48px)]"
+          style={{
+            maskImage: "linear-gradient(to bottom, transparent, black 18%, black 82%, transparent)",
+            WebkitMaskImage: "linear-gradient(to bottom, transparent, black 18%, black 82%, transparent)",
+          }}
+        />
+        {/* Minimal embossed seal rings */}
+        <div className="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full border border-amber-600/40 dark:border-amber-400/20 flex items-center justify-center">
+          <div className="w-60 h-60 rounded-full border border-dashed border-amber-600/50 dark:border-amber-400/25 flex items-center justify-center">
+            <div className="w-40 h-40 rounded-full border border-amber-600/30 dark:border-amber-400/15" />
+          </div>
+        </div>
+        {/* Soft ambient amber glow */}
+        <div className="pointer-events-none absolute -bottom-20 -left-20 w-72 h-72 bg-amber-500/25 dark:bg-amber-500/10 rounded-full blur-3xl" />
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
           <motion.div 
             initial={{ opacity: 0, y: -30 }} 
@@ -686,9 +720,9 @@ export function Home() {
                 transition={{ delay: i * 0.1, type: "spring" }}
                 whileHover={{ y: -10 }}
                 key={i}
-                className="w-[70vw] sm:w-[350px] snap-center bg-white/80 dark:bg-slate-800/80 backdrop-blur-md rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-slate-200/50 dark:border-slate-700/50 shadow-xl group hover:border-amber-500/50 transition-all flex flex-col h-full relative overflow-hidden flex-shrink-0"
+                className="w-[70vw] sm:w-[350px] snap-center bg-white/80 dark:bg-slate-800/80 backdrop-blur-md rounded-2xl sm:rounded-3xl p-5 sm:p-8 border-2 border-slate-300/90 dark:border-slate-500/70 shadow-xl shadow-slate-900/15 dark:shadow-black/50 group hover:border-amber-500/80 dark:hover:border-amber-400/70 transition-all flex flex-col h-full relative overflow-hidden flex-shrink-0"
               >
-                <div className="absolute top-0 right-0 -mr-6 -mt-6 w-32 h-32 bg-amber-500/10 rounded-full blur-2xl group-hover:bg-amber-500/20 transition-colors" />
+                <div className="pointer-events-none absolute top-0 right-0 -mr-6 -mt-6 w-36 h-36 bg-amber-500/25 dark:bg-amber-500/20 rounded-full blur-2xl group-hover:bg-amber-500/40 dark:group-hover:bg-amber-500/35 transition-colors" />
                 <Award className="text-amber-500 mb-6 shrink-0 w-10 h-10 sm:w-12 sm:h-12" />
                 <h3 className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold mb-3 text-slate-900 dark:text-white leading-tight break-words">{cert.title}</h3>
                 <p className="text-slate-600 dark:text-slate-300 font-semibold mb-1 break-words">{cert.issuer}</p>
@@ -710,7 +744,14 @@ export function Home() {
 
       {/* Hobbies Section */}
       <section id="hobbies" className="py-7 md:py-20 relative overflow-hidden border-y border-slate-200/50 dark:border-slate-800/50">
-        <div className="absolute inset-0 opacity-[0.05] dark:opacity-[0.05]" style={{ backgroundImage: 'radial-gradient(circle at 10px 10px, rgba(128,128,128,1) 1px, transparent 0)', backgroundSize: '40px 40px' }}></div>
+        <div
+          className="absolute inset-0 pointer-events-none opacity-[0.2] dark:opacity-[0.12]"
+          style={{
+            backgroundImage: palettePattern,
+            backgroundRepeat: "repeat",
+            backgroundSize: "140px 140px",
+          }}
+        />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
             initial={{ opacity: 0, y: -30 }} 
@@ -719,7 +760,7 @@ export function Home() {
             className="text-center mb-16"
           >
             <h2 className="font-['Space_Grotesk'] text-[clamp(1.75rem,5vw,2.5rem)] font-bold mb-4 flex flex-wrap items-center justify-center gap-3 text-slate-900 dark:text-white break-words px-2">
-              <Palette className="text-rose-500 shrink-0 w-10 h-10 sm:w-12 sm:h-12" /> Outside of <span className="text-rose-600 dark:text-rose-400">Code</span>
+              <Wand2 className="text-rose-500 shrink-0 w-10 h-10 sm:w-12 sm:h-12" /> Outside of <span className="text-rose-600 dark:text-rose-400">Code</span>
             </h2>
             <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg break-words">When I'm not building software, you can find me exploring my creative side.</p>
           </motion.div>
@@ -728,7 +769,7 @@ export function Home() {
             {[
               {
                 title: "Drawing Heals",
-                icon: Palette,
+                icon: Feather,
                 color: "text-rose-500",
                 bg: "bg-rose-100 dark:bg-rose-900/30",
                 glow: "bg-rose-400/15 group-hover:bg-rose-400/25",
@@ -804,7 +845,19 @@ export function Home() {
       <section id="reviews" className="py-7 md:py-20 relative overflow-hidden">
         <Toaster position="bottom-right" />
         
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-sky-500/10 via-transparent to-transparent pointer-events-none"></div>
+        {/* Soft tinted base wash (light mode only) */}
+        <div className="absolute inset-0 bg-gradient-to-br from-sky-100/75 via-sky-50/40 to-violet-100/65 dark:from-transparent dark:via-transparent dark:to-transparent pointer-events-none"></div>
+
+        {/* Bottom-left sky glow (boosted in light mode, unchanged in dark) */}
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-sky-500/35 via-sky-300/15 to-transparent dark:from-sky-500/10 dark:via-transparent dark:to-transparent pointer-events-none"></div>
+
+        {/* Top-right soft violet glow (matches the avatar gradient) */}
+        <div className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-violet-400/25 dark:opacity-0 rounded-full blur-3xl"></div>
+
+        {/* Minimal oversized quote marks using your loaded Playfair Display font */}
+        <span aria-hidden="true" className="pointer-events-none select-none font-['Playfair_Display'] text-[14rem] sm:text-[18rem] leading-none text-sky-500/15 dark:text-sky-400/[0.06] absolute top-6 left-4 sm:left-12">“</span>
+        <span aria-hidden="true" className="pointer-events-none select-none font-['Playfair_Display'] text-[14rem] sm:text-[18rem] leading-none text-violet-500/15 dark:text-sky-400/[0.05] absolute -bottom-12 right-4 sm:right-12">”</span>
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 overflow-hidden">
           
           <motion.div 

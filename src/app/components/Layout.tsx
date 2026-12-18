@@ -18,7 +18,7 @@ function LoadingScreen({ onComplete }: { onComplete: () => void }) {
       initial={{ opacity: 1 }}
       exit={{ opacity: 0, y: -50 }}
       transition={{ duration: 0.8, ease: "easeInOut" }}
-      className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-white dark:bg-slate-950"
+      className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#eff6f6] dark:bg-slate-950"
     >
       <motion.div 
         animate={{ scale: [1, 1.2, 1], rotate: [0, 360, 360] }}
@@ -77,7 +77,7 @@ function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 z-50 w-full backdrop-blur-xl bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/50 dark:border-slate-800/50 transition-colors duration-300 shadow-sm">
+    <nav className="fixed top-0 z-50 w-full backdrop-blur-xl bg-[#e4efef]/85 dark:bg-slate-900/80 border-b border-teal-900/15 dark:border-slate-700/60 shadow-[0_4px_20px_-6px_rgba(13,148,136,0.12)] dark:shadow-[0_4px_24px_-6px_rgba(0,0,0,0.55)] transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Brand - Always Visible */}
@@ -151,7 +151,7 @@ function Navbar() {
             animate={{ opacity: 1, height: "100vh" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.4, ease: "easeInOut" }}
-            className="lg:hidden fixed inset-0 top-20 bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl z-40 overflow-y-auto"
+            className="lg:hidden fixed inset-0 top-20 bg-[#eff6f6]/95 dark:bg-slate-950/95 backdrop-blur-xl z-40 overflow-y-auto"
           >
             <div className="flex flex-col items-center justify-center min-h-[calc(100vh-80px)] gap-8 p-8">
               {NAV_LINKS.map((item, i) => (
@@ -257,7 +257,7 @@ export function Layout() {
         {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
       </AnimatePresence>
 
-      <div className={cn("min-h-screen flex flex-col bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-50 transition-colors duration-300 scroll-smooth selection:bg-violet-500/30", isLoading ? "hidden" : "flex")}>
+      <div className={cn("min-h-screen flex flex-col bg-[#eff6f6] dark:bg-slate-950 text-slate-900 dark:text-slate-50 transition-colors duration-300 scroll-smooth selection:bg-violet-500/30", isLoading ? "hidden" : "flex")}>
         <Navbar />
         <main className="flex-grow pt-20">
           <Outlet />
