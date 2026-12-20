@@ -1,105 +1,317 @@
-# React + TypeScript + Vite
+<div align="center">
+  <a id="top"></a>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+  <br />
 
-Currently, two official plugins are available:
+  <!-- Swap ./public/favicon.svg to ./public/AsmitaLogo.png anytime if you add a PNG logo -->
+  <img src="./public/favicon.svg" alt="Asmita Kumari Logo" width="96" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+  <h1>Asmita Kumari<span style="color:#7c3aed;">.</span></h1>
 
-## React Compiler
+  <p>
+    <strong>Full-Stack Web Developer</strong> &nbsp;·&nbsp; UI Craft, Interactive Motion &amp; Clean Architecture
+  </p>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  <p>
+    <em>"Let's build something extraordinary."</em>
+  </p>
 
-## Expanding the ESLint configuration
+  <!-- Live Portfolio Button -->
+  <p>
+    <a href="https://asmitakumari-portfolio.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/Live%20Portfolio-asmitakumari--portfolio.vercel.app-7c3aed?style=flat-square&logo=vercel&logoColor=white" alt="Live Portfolio on Vercel" />
+    </a>
+  </p>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+  <!-- Subtle Status & Stack Badges -->
+  <p>
+    <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+    <img src="https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Motion-0f172a?style=flat-square&logo=framer&logoColor=a78bfa" alt="Motion" />
+    <img src="https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+    <img src="https://img.shields.io/badge/Hosted%20on-Vercel-0f172a?style=flat-square&logo=vercel&logoColor=ffffff" alt="Vercel" />
+  </p>
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+  <!-- Quick Jump Navigation -->
+  <p>
+    <a href="https://asmitakumari-portfolio.vercel.app/"  target="_blank">🌐 Live Site</a> &nbsp;·&nbsp;
+    <a href="#about">About</a> &nbsp;·&nbsp;
+    <a href="#design-system">Design System</a> &nbsp;·&nbsp;
+    <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+    <a href="#projects">Projects</a> &nbsp;·&nbsp;
+    <a href="#certifications">Certifications</a> &nbsp;·&nbsp;
+    <a href="#outside-of-code">Outside of Code</a> &nbsp;·&nbsp;
+    <a href="#run-locally">Run Locally</a>
+  </p>
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+  <br />
+</div>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
 
-```
+<a id="about"></a>
+## 👋 About Me
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Hi, I'm **Asmita** — a full-stack web developer with a Computer Science & Applications background who cares just as much about visual polish and micro-interactions as solid application logic.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- 🛠️ I build responsive, modern web apps with **React**, **Vite**, **TypeScript**, **Node.js**, and **Tailwind CSS**
+- ✨ I focus on subtle theming, accessible contrast across **light and dark modes**, smooth **Motion** choreography, and **Lottie** illustrations
+- ☁️ I deploy full-stack and frontend projects on **Vercel** (running **Node.js 24**) and integrate **Firebase** for real-time data flows
+- 🎯 Always learning—spanning full-stack engineering, DSA, cloud fundamentals, and generative AI
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
 
-```
+<a id="design-system"></a>
+## 🎨 Portfolio Design Highlights
 
+Every section of this portfolio has its own subtle visual identity tuned for both a **dewy blue-green light mode** (`#eff6f6`) and a **deep slate dark mode** (`slate-950`), separated by a translucent glass navbar (`#e4efef/85` light · `slate-900/80` dark).
 
-# My Installation:  VITE+Tailwind+TypeScript+shadcn
+| Section | Visual Accent | Signature Background & Motion |
+| :--- | :---: | :--- |
+| **Preloader & Nav** | 🟣 Violet / Teal | Slow-mo left-to-right logo reveal with diagonal sheen sweep + theme toggle spring pill |
+| **About** | 🟣 Violet & 🟢 Teal | Dual ambient blur glows balanced for both white/dewy light mode and `slate-950` dark mode |
+| **Technical Stack** | 🩵 Teal | Crisp dual-theme grid pattern, `Skills.json` Lottie, soft slate-tinted skill cards |
+| **Experience** | ⚪ Neutral Slate | Repeating geometric zigzag SVG-style CSS gradient pattern |
+| **Featured Projects** | 🟣 Violet | Horizontal snap-scroll gallery over radial dots with dotted accent edge rail |
+| **Academic Journey** | 🌹 Rose | Minimal ruled-notebook lines, double rose margin rule & `Education.json` Lottie |
+| **Certifications** | 🟡 Amber | Diagonal watermark lines, embossed concentric seal rings & bold dual-theme cards |
+| **Testimonials** | 🔵 Sky / Violet | Live Firebase review queue over sky-to-violet light wash & oversized *Playfair Display* quotes |
+| **Outside of Code** | 🌸 Rose / Sky / Green | Staggered repeating `Palette` SVG wallpaper, color-coded card glows & `Draw.json` Lottie |
 
-npm create vite@latest my-portfolio-ts -- --template react-ts
+<details>
+  <summary><strong>Typography &amp; Theme Tokens</strong></summary>
 
-cd my-portfolio-ts
+  <br />
+
+  | Token | Light Mode | Dark Mode |
+  | :--- | :--- | :--- |
+  | **Page Canvas** | `#eff6f6` (Dewy blue-green) | `slate-950` |
+  | **Navbar Surface** | `#e4efef/85` + backdrop blur | `slate-900/80` + backdrop blur |
+  | **Card Surfaces** | `white/80` – `slate-100/90` | `slate-800/80` – `slate-800/90` |
+  | **Heading Font** | `Space Grotesk` | `Space Grotesk` |
+  | **Display Accent** | `Playfair Display` | `Playfair Display` |
+
+</details>
+
+---
+
+<a id="tech-stack"></a>
+## 🧰 Tech Stack & Tooling
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><strong>Frontend &amp; UI</strong></td>
+    <td align="center" width="25%"><strong>Backend &amp; Data</strong></td>
+    <td align="center" width="25%"><strong>Motion &amp; Assets</strong></td>
+    <td align="center" width="25%"><strong>Hosting, Build &amp; Design</strong></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://react.dev"><img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></a><br />
+      <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a><br />
+      <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /><br />
+      <img src="https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" /><br />
+      <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&color=1572B6" alt="CSS3" /><br />
+      <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" /></a><br />
+      <a href="https://getbootstrap.com"><img src="https://img.shields.io/badge/Bootstrap-0f172a?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" /></a><br />
+      <a href="https://reactrouter.com"><img src="https://img.shields.io/badge/React%20Router-0f172a?style=flat-square&logo=reactrouter&logoColor=CA4245" alt="React Router" /></a>
+    </td>
+    <td align="center">
+      <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /></a><br />
+      <a href="https://www.djangoproject.com"><img src="https://img.shields.io/badge/Django-0f172a?style=flat-square&logo=django&logoColor=44B78B" alt="Django" /></a><br />
+      <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js%2024-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js 24" /></a><br />
+      <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /></a><br />
+      <a href="https://redis.io"><img src="https://img.shields.io/badge/Redis-0f172a?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" /></a><br />
+      <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" /></a>
+    </td>
+    <td align="center">
+      <a href="https://motion.dev"><img src="https://img.shields.io/badge/Motion-0f172a?style=flat-square&logo=framer&logoColor=a78bfa" alt="Motion" /></a><br />
+      <img src="https://img.shields.io/badge/Lottie%20JSON-0f172a?style=flat-square&color=0d9488" alt="Lottie JSON" /><br />
+      <a href="https://lucide.dev"><img src="https://img.shields.io/badge/Lucide%20Icons-0f172a?style=flat-square&color=e11d48" alt="Lucide Icons" /></a><br />
+      <img src="https://img.shields.io/badge/Inline%20SVG%20Patterns-0f172a?style=flat-square&color=64748b" alt="Inline SVG Patterns" />
+    </td>
+    <td align="center">
+      <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" /></a><br />
+      <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-0f172a?style=flat-square&logo=vercel&logoColor=ffffff" alt="Vercel" /></a><br />
+      <a href="https://render.com"><img src="https://img.shields.io/badge/Render-0f172a?style=flat-square&logo=render&logoColor=46E3B7" alt="Render" /></a><br />
+      <img src="https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05032" alt="Git" /><br />
+      <img src="https://img.shields.io/badge/Figma-0f172a?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" /><br />
+      <img src="https://img.shields.io/badge/Canva-0f172a?style=flat-square&logo=canva&logoColor=00C4CC" alt="Canva" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<a id="projects"></a>
+## 🚀 Selected Projects
+
+A snapshot of projects built and deployed on **Vercel**:
+
+| Project | Overview | Technologies Used | Link |
+| :--- | :--- | :--- | :---: |
+| **Personal Portfolio** *(this repo)* | Dual-theme developer portfolio with custom SVG patterns, Lottie animations & live Firebase reviews | React · TypeScript · Vite · Tailwind CSS · Motion · Lottie · Firebase · Vercel | [Live Demo](https://asmitakumari-portfolio.vercel.app/) |
+| **E-Krisshak 2.0** (`e-krisshak`) | Full-stack platform with `bhooswami` & `krisshak` roles, district-wide listings, favorites toggling & connection requests | React · Django · Python · MySQL · Bootstrap · Redis · Vercel · Render | — |
+| **LineUp** (`lineup`) | Full-stack web application | React · Django · Python · MySQL · Bootstrap · Motion · Redis · Vercel · Render | — |
+| **Musicana** (`music-player`) | Browser-based music player web app | HTML5 · CSS3 · JavaScript | — |
+| **EasyResumes** (`resume-builder`) | Resume creation web application | HTML5 · CSS3 · JavaScript | — |
+| **TextUtils** (`text-utils`) | Text utility & formatting web tool | HTML5 · CSS3 · JavaScript | — |
+| **care-free** | Deployed web application on Vercel | Deployed on Vercel *(send stack to add)* | — |
+| **stone-paper-scissors** | Interactive browser game deployed on Vercel | Deployed on Vercel *(send stack to add)* | — |
+
+---
+
+<a id="certifications"></a>
+## 🏆 Licenses & Certifications
+
+**Featured Credentials:**
+- ☁️ **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** — *Oracle*
+- ⚙️ **Node.js — Master the Fundamentals** — *Scaler*
+- 🧠 **Data Structures & Algorithms** — *Accenture*
+- 💻 **Full Stack Web Development Internship** — *GenzEducateWing*
+- 🎨 **Front End Web Development Internship** — *Coding Raja*
+
+<details>
+  <summary><strong>View all 21 certifications &amp; workshops</strong></summary>
+
+  <br />
+
+  | # | Credential | Issuer |
+  | :-: | :--- | :--- |
+  | 1 | Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle |
+  | 2 | Node.js — Master the Fundamentals | Scaler |
+  | 3 | Cyber Hygiene | MeitY |
+  | 4 | Data Structures and Algorithms | Accenture |
+  | 5 | Full Stack Web Development Internship (2 Months) | GenzEducateWing |
+  | 6 | Front End Web Development Internship (1 Month) | Coding Raja |
+  | 7 | TCS iON CareerEdge — Young Professional | TCS |
+  | 8 | Women & AI | Dell |
+  | 9 | How To Get A Job | UNICEF |
+  | 10 | Career Guidance Webinar | SkillDunia |
+  | 11 | Career Development Workshop & Recruitment Drive | IREED |
+  | 12 | Understanding SEO | WhiteBoard Labs |
+  | 13 | Master Full Stack Development | GreatLearning |
+  | 14 | Artificial Intelligence Fundamentals | GreatLearning |
+  | 15 | Introduction to Machine Learning | GreatLearning |
+  | 16 | Python for Data Analysis | GreatLearning |
+  | 17 | Data Visualization in PowerBI | GreatLearning |
+  | 18 | Data Structures | GreatLearning |
+  | 19 | ChatGPT | GreatLearning |
+  | 20 | Excel for Beginners | GreatLearning |
+  | 21 | Web Development | GreatLearning |
+
+</details>
+
+---
+
+<a id="outside-of-code"></a>
+## 🧭 Outside of Code
+
+When I'm away from the keyboard, creativity takes a few different forms—the same elements tucked into my logo:
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🎨 Drawing Heals</h3>
+      <sub>Sketching &amp; fine art on paper</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🎧 Music Vibes</h3>
+      <sub>Unwinding &amp; finding focus through sound</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🌿 Nature Walks</h3>
+      <sub>Stepping outside to reset &amp; recharge</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+<a id="run-locally"></a>
+## ⚡ Project Structure & Local Setup
+
+<details>
+  <summary><strong>Key files in this repository</strong></summary>
+
+  ```text
+  .
+  ├── index.html                  # App entry & favicon config
+  ├── vite.config.ts              # Vite config & @/ path alias
+  ├── public/
+  │   ├── favicon.svg             # Primary SVG logo (used in nav, loader & tab)
+  │   └── cert/                   # Credential PDFs & workshop certificates
+  └── src/
+      ├── assets/animations/      # Lottie JSONs (Draw, Skills, Education)
+      ├── components/layout.tsx   # LoadingScreen, Navbar & Footer
+      ├── context/ThemeContext.tsx # Light/dark theme state
+      └── pages/Home.tsx          # Portfolio sections & Firebase reviews
+  ```
+
+</details>
+
+<br />
+
+```bash
+# Install dependencies
 npm install
 
-npm run dev 
+# Start the Vite development server
+npm run dev
 
-npm install -D tailwindcss@3 postcss autoprefixer @types/node
+# Build for production
+npm run build
 
-npx tailwindcss init -p
+# Preview the production build locally
+npm run preview
+```
 
-add alias to main tsconfig.json and tsconfig.app.json and ignore deprecations
+---
 
-npx shadcn@latest init
+<div align="center">
+  <br />
 
-npx shadcn@latest add accordion button ...
+  <sub>Crafted with ❤️ by <strong>Asmita</strong></sub>
 
-remove   "$schema": "https://ui.shadcn.com/schema.json", from components.json
+  <br /><br />
 
-make files
+  <a href="#top">
+    <img src="https://img.shields.io/badge/Back%20to%20Top-0f172a?style=flat-square&color=7c3aed" alt="Back to Top" />
+  </a>
 
-install dpendencies by "npm i ..."
+  <br />
+</div>
 
-run by "npm run dev"
 
-To Open in VS Code: CTRL+SHIFT+P > Browser > link
+<!--  My Installation:  React + VITE + Tailwind + TypeScript + shadcn + FireStore + Canva + Figma + Vercel + GitHub
+
+    npm create vite@latest my-portfolio-ts -- --template react-ts
+
+    cd my-portfolio-ts
+    npm install
+
+    npm run dev 
+
+    npm install -D tailwindcss@3 postcss autoprefixer @types/node
+
+    npx tailwindcss init -p
+
+    add alias to main tsconfig.json and tsconfig.app.json and ignore deprecations
+
+    npx shadcn@latest init
+
+    npx shadcn@latest add accordion button ...
+
+    remove   "$schema": "https://ui.shadcn.com/schema.json", from components.json
+
+    make files
+
+    install dpendencies by "npm i ..."
+
+    run by "npm run dev"
+
+    To Open in VS Code: CTRL+SHIFT+P > Browser > link                    
+
+-->

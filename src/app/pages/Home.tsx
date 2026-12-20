@@ -20,7 +20,7 @@ import Draw from "../../assets/animations/Draw.json";
 import Musics from "../../assets/animations/Musics.json";
 import Nature from "../../assets/animations/Nature.json";
 
-const ROLES = ["Full Stack Developer", "UI/UX Enthusiast", "Problem Solver", "Software Engineer"];
+const ROLES = ["Full Stack Developer", "UI/UX Enthusiast", "Problem Solver", "Data Enthusiast"];
 
 const SKILLS = [
   { name: "JavaScript", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg", border: "border-[#F7DF1E]/30", shadow: "hover:shadow-[#F7DF1E]/20" },
@@ -46,7 +46,7 @@ export function Home() {
   const [age, setAge] = useState<number>(0);
 
   useEffect(() => {
-      const defaultTitle = "✨ Asmita Kumari • Full Stack Developer";
+      const defaultTitle = "Asmita Kumari • Full Stack Developer ✨";
       document.title = defaultTitle;
 
       const handleVisibilityChange = () => {

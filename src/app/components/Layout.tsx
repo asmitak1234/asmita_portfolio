@@ -1,6 +1,6 @@
 import { Link, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
-import { Moon, Sun, Code2, Sparkles, Menu, X } from "lucide-react";
+import { Moon, Sun, Sparkles, Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { cn } from "../utils/cn";
 import { useEffect, useState } from "react";
@@ -20,13 +20,42 @@ function LoadingScreen({ onComplete }: { onComplete: () => void }) {
       transition={{ duration: 0.8, ease: "easeInOut" }}
       className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#eff6f6] dark:bg-slate-950"
     >
-      <motion.div 
-        animate={{ scale: [1, 1.2, 1], rotate: [0, 360, 360] }}
-        transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-        className="bg-violet-100 dark:bg-violet-900/30 p-4 rounded-3xl mb-6 shadow-2xl shadow-violet-500/20"
-      >
-        <Code2 size={64} strokeWidth={2} className="text-violet-600 dark:text-violet-400" />
-      </motion.div>
+      <div className="relative mb-6 flex items-center justify-center">
+        {/* Soft ambient aura blooming behind the logo */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.7 }}
+          animate={{ opacity: [0, 0.9, 0.65], scale: [0.7, 1.15, 1.05] }}
+          transition={{ duration: 2.6, ease: [0.22, 1, 0.36, 1] }}
+          className="pointer-events-none absolute -inset-4 rounded-[2rem] bg-gradient-to-tr from-violet-500/35 via-teal-400/25 to-rose-400/25 blur-2xl"
+        />
+
+        {/* Frosted logo frame with slow-mo reveal + shine sweep */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9, y: 12 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
+          className="relative overflow-hidden rounded-3xl bg-white/70 dark:bg-slate-900/60 backdrop-blur-md border border-white/80 dark:border-violet-400/25 p-5 shadow-[0_20px_50px_-15px_rgba(124,58,237,0.28)] dark:shadow-[0_20px_55px_-15px_rgba(139,92,246,0.38)]"
+        >
+          {/* Slow-motion left-to-right reveal */}
+          <motion.img
+            src="/favicon.svg"
+            alt="Asmita logo"
+            draggable={false}
+            initial={{ clipPath: "inset(0% 100% 0% 0%)", opacity: 0.2, scale: 0.96 }}
+            animate={{ clipPath: "inset(0% 0% 0% 0%)", opacity: 1, scale: 1 }}
+            transition={{ delay: 0.2, duration: 1.7, ease: [0.22, 1, 0.36, 1] }}
+            className="relative z-10 h-20 sm:h-24 w-auto max-w-[220px] object-contain"
+          />
+
+          {/* Diagonal shiny sweep */}
+          <motion.div
+            initial={{ x: "-160%", opacity: 0 }}
+            animate={{ x: "220%", opacity: [0, 1, 1, 0] }}
+            transition={{ delay: 1.45, duration: 1.35, ease: "easeInOut" }}
+            className="pointer-events-none absolute inset-y-0 left-0 z-20 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/85 dark:via-white/45 to-transparent"
+          />
+        </motion.div>
+      </div>
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -82,10 +111,20 @@ function Navbar() {
         <div className="flex justify-between items-center h-20">
           {/* Brand - Always Visible */}
           <Link to="/" className="flex items-center gap-3 group z-50">
-            <motion.div whileHover={{ rotate: 180, scale: 1.1 }} transition={{ duration: 0.3 }}>
-              <div className="bg-violet-100 dark:bg-violet-900/30 p-2 rounded-xl">
-                <Code2 size={28} strokeWidth={2.5} className="text-violet-600 dark:text-violet-400 group-hover:text-rose-500 transition-colors" />
-              </div>
+            <motion.div
+              whileHover={{ scale: 1.06, y: -1 }}
+              whileTap={{ scale: 0.96 }}
+              transition={{ type: "spring", stiffness: 320, damping: 22 }}
+              className="relative overflow-hidden bg-white/75 dark:bg-violet-900/30 border border-slate-200/80 dark:border-violet-400/20 p-1.5 rounded-xl shadow-sm group-hover:shadow-md group-hover:shadow-violet-500/20 transition-shadow duration-300"
+            >
+              <img
+                src="/favicon.svg"
+                alt="Asmita logo"
+                draggable={false}
+                className="relative z-10 h-8 w-auto max-w-[120px] object-contain"
+              />
+              {/* Subtle shine glide on hover */}
+              <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-1/2 -skew-x-12 -translate-x-[180%] group-hover:translate-x-[260%] transition-transform duration-700 ease-out bg-gradient-to-r from-transparent via-white/80 dark:via-white/40 to-transparent" />
             </motion.div>
             <span className="font-['Space_Grotesk'] font-bold text-2xl tracking-tight text-slate-900 dark:text-white">
               Asmita<span className="text-violet-600 dark:text-violet-400">.</span>
