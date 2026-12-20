@@ -19,7 +19,7 @@
   <!-- Live Portfolio Button -->
   <p>
     <a href="https://asmitakumari-portfolio.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Live%20Portfolio-asmitakumari--portfolio.vercel.app-7c3aed?style=flat-square&logo=vercel&logoColor=white" alt="Live Portfolio on Vercel" />
+      <img src="https://img.shields.io/badge/Live%20Portfolio-asmitakumari--portfolio.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" height="38" alt="Live Portfolio on Vercel" />
     </a>
   </p>
 
@@ -29,8 +29,8 @@
     <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
     <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
     <img src="https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/Motion-0f172a?style=flat-square&logo=framer&logoColor=a78bfa" alt="Motion" />
     <img src="https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+    <img src="https://img.shields.io/badge/LottieFiles-0f172a?style=flat-square&logo=lottiefiles&logoColor=00DDB3" alt="LottieFiles" />
     <img src="https://img.shields.io/badge/Hosted%20on-Vercel-0f172a?style=flat-square&logo=vercel&logoColor=ffffff" alt="Vercel" />
   </p>
 
@@ -57,7 +57,7 @@
 Hi, I'm **Asmita** — a full-stack web developer with a Computer Science & Applications background who cares just as much about visual polish and micro-interactions as solid application logic.
 
 - 🛠️ I build responsive, modern web apps with **React**, **Vite**, **TypeScript**, **Node.js**, and **Tailwind CSS**
-- ✨ I focus on subtle theming, accessible contrast across **light and dark modes**, smooth **Motion** choreography, and **Lottie** illustrations
+- ✨ I focus on subtle theming, accessible contrast across **light and dark modes**, and smooth **LottieFiles** animations
 - ☁️ I deploy full-stack and frontend projects on **Vercel** (running **Node.js 24**) and integrate **Firebase** for real-time data flows
 - 🎯 Always learning—spanning full-stack engineering, DSA, cloud fundamentals, and generative AI
 
@@ -68,7 +68,7 @@ Hi, I'm **Asmita** — a full-stack web developer with a Computer Science & Appl
 
 Every section of this portfolio has its own subtle visual identity tuned for both a **dewy blue-green light mode** (`#eff6f6`) and a **deep slate dark mode** (`slate-950`), separated by a translucent glass navbar (`#e4efef/85` light · `slate-900/80` dark).
 
-| Section | Visual Accent | Signature Background & Motion |
+| Section | Visual Accent | Signature Background & Animations |
 | :--- | :---: | :--- |
 | **Preloader & Nav** | 🟣 Violet / Teal | Slow-mo left-to-right logo reveal with diagonal sheen sweep + theme toggle spring pill |
 | **About** | 🟣 Violet & 🟢 Teal | Dual ambient blur glows balanced for both white/dewy light mode and `slate-950` dark mode |
@@ -104,7 +104,7 @@ Every section of this portfolio has its own subtle visual identity tuned for bot
   <tr>
     <td align="center" width="25%"><strong>Frontend &amp; UI</strong></td>
     <td align="center" width="25%"><strong>Backend &amp; Data</strong></td>
-    <td align="center" width="25%"><strong>Motion &amp; Assets</strong></td>
+    <td align="center" width="25%"><strong>Animations &amp; Assets</strong></td>
     <td align="center" width="25%"><strong>Hosting, Build &amp; Design</strong></td>
   </tr>
   <tr>
@@ -127,8 +127,7 @@ Every section of this portfolio has its own subtle visual identity tuned for bot
       <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" /></a>
     </td>
     <td align="center">
-      <a href="https://motion.dev"><img src="https://img.shields.io/badge/Motion-0f172a?style=flat-square&logo=framer&logoColor=a78bfa" alt="Motion" /></a><br />
-      <img src="https://img.shields.io/badge/Lottie%20JSON-0f172a?style=flat-square&color=0d9488" alt="Lottie JSON" /><br />
+      <a href="https://lottiefiles.com"><img src="https://img.shields.io/badge/LottieFiles-0f172a?style=flat-square&logo=lottiefiles&logoColor=00DDB3" alt="LottieFiles" /></a><br />
       <a href="https://lucide.dev"><img src="https://img.shields.io/badge/Lucide%20Icons-0f172a?style=flat-square&color=e11d48" alt="Lucide Icons" /></a><br />
       <img src="https://img.shields.io/badge/Inline%20SVG%20Patterns-0f172a?style=flat-square&color=64748b" alt="Inline SVG Patterns" />
     </td>
@@ -152,7 +151,7 @@ A snapshot of projects built and deployed on **Vercel**:
 
 | Project | Overview | Technologies Used | Link |
 | :--- | :--- | :--- | :---: |
-| **Personal Portfolio** *(this repo)* | Dual-theme developer portfolio with custom SVG patterns, Lottie animations & live Firebase reviews | React · TypeScript · Vite · Tailwind CSS · Motion · Lottie · Firebase · Vercel | [Live Demo](https://asmitakumari-portfolio.vercel.app/) |
+| **Personal Portfolio** *(this repo)* | Dual-theme developer portfolio with custom SVG patterns, LottieFiles Lottie animations & live Firebase reviews | React · TypeScript · Vite · Tailwind CSS · LottieFiles · Lottie · Firebase · Vercel | [Live Demo](https://asmitakumari-portfolio.vercel.app/) |
 | **E-Krisshak 2.0** (`e-krisshak`) | Full-stack platform with `bhooswami` & `krisshak` roles, district-wide listings, favorites toggling & connection requests | React · Django · Python · MySQL · Bootstrap · Redis · Vercel · Render | — |
 | **LineUp** (`lineup`) | Full-stack web application | React · Django · Python · MySQL · Bootstrap · Motion · Redis · Vercel · Render | — |
 | **Musicana** (`music-player`) | Browser-based music player web app | HTML5 · CSS3 · JavaScript | — |
@@ -285,7 +284,7 @@ npm run preview
 </div>
 
 
-<!--  My Installation:  React + VITE + Tailwind + TypeScript + shadcn + FireStore + Canva + Figma + Vercel + GitHub
+<!--  My Installation:  React + VITE + Tailwind + TypeScript + shadcn + FireStore + Canva + Figma + Vercel + GitHub + LottieFiles
 
     npm create vite@latest my-portfolio-ts -- --template react-ts
 
