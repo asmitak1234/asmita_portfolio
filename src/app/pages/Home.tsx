@@ -935,11 +935,11 @@ export function Home() {
                 <div className="grid sm:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-xs font-bold uppercase tracking-wider text-slate-500 ml-2">Your Name</label>
-                    <input required type="text" value={newReview.name} onChange={(e) => setNewReview({...newReview, name: e.target.value})} placeholder="John Doe" className="bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-sky-500 w-full transition-all text-slate-900 dark:text-white placeholder:text-slate-400" />
+                    <input required type="text" value={newReview.name} onChange={(e) => setNewReview({...newReview, name: e.target.value})} placeholder="Kiran Yadav" className="bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-sky-500 w-full transition-all text-slate-900 dark:text-white placeholder:text-slate-400" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-xs font-bold uppercase tracking-wider text-slate-500 ml-2">Your Role / Company</label>
-                    <input required type="text" value={newReview.role} onChange={(e) => setNewReview({...newReview, role: e.target.value})} placeholder="CEO at TechCorp" className="bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-sky-500 w-full transition-all text-slate-900 dark:text-white placeholder:text-slate-400" />
+                    <input required type="text" value={newReview.role} onChange={(e) => setNewReview({...newReview, role: e.target.value})} placeholder="CEO at E-Krisshak" className="bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-sky-500 w-full transition-all text-slate-900 dark:text-white placeholder:text-slate-400" />
                   </div>
                 </div>
 
