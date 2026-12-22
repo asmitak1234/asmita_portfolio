@@ -56,7 +56,7 @@
 
 Hi, I'm **Asmita** — a full-stack web developer with a Computer Science & Applications background who cares just as much about visual polish and micro-interactions as solid application logic.
 
-- 🛠️ I build responsive, modern web apps with **React**, **Vite**, **TypeScript**, **Node.js**, and **Tailwind CSS**
+- 🛠️ I build real world, responsive, modern web apps with **React**, **Vite**, **TypeScript**, **Node.js**, and **Tailwind CSS**
 - ✨ I focus on subtle theming, accessible contrast across **light and dark modes**, and smooth **LottieFiles** animations
 - ☁️ I deploy full-stack and frontend projects on **Vercel** (running **Node.js 24**) and integrate **Firebase** for real-time data flows
 - 🎯 Always learning—spanning full-stack engineering, DSA, cloud fundamentals, and generative AI
@@ -152,13 +152,12 @@ A snapshot of projects built and deployed on **Vercel**:
 | Project | Overview | Technologies Used | Link |
 | :--- | :--- | :--- | :---: |
 | **Personal Portfolio** *(this repo)* | Dual-theme developer portfolio with custom SVG patterns, LottieFiles Lottie animations & live Firebase reviews | React · TypeScript · Vite · Tailwind CSS · LottieFiles · Lottie · Firebase · Vercel | [Live Demo](https://asmitakumari-portfolio.vercel.app/) |
-| **E-Krisshak 2.0** (`e-krisshak`) | Full-stack platform with `bhooswami` & `krisshak` roles, district-wide listings, favorites toggling & connection requests | React · Django · Python · MySQL · Bootstrap · Redis · Vercel · Render | — |
-| **LineUp** (`lineup`) | Full-stack web application | React · Django · Python · MySQL · Bootstrap · Motion · Redis · Vercel · Render | — |
-| **Musicana** (`music-player`) | Browser-based music player web app | HTML5 · CSS3 · JavaScript | — |
-| **EasyResumes** (`resume-builder`) | Resume creation web application | HTML5 · CSS3 · JavaScript | — |
-| **TextUtils** (`text-utils`) | Text utility & formatting web tool | HTML5 · CSS3 · JavaScript | — |
-| **care-free** | Deployed web application on Vercel | Deployed on Vercel *(send stack to add)* | — |
-| **stone-paper-scissors** | Interactive browser game deployed on Vercel | Deployed on Vercel *(send stack to add)* | — |
+| **E-Krisshak 2.0** (`e-krisshak`) | Full-stack platform with `bhooswami` & `krisshak` roles, district-wide listings, favorites toggling & connection requests | React · Django · Python · MySQL · Bootstrap · Motion · Redis · Vercel · Render | [Live Demo](https://e-krisshak2.vercel.app/) |
+| **LineUp** (`lineup`) | Full-stack task management web application | React · Django · Python · MySQL · Bootstrap · Redis · Vercel | [Live Demo](https://lineup-nu.vercel.app/login) |
+| **E-Krisshak** (`e-krisshak`) | Full-stack farmer availability management web application | React · Django · Python · MySQL · Bootstrap · Redis · Vercel | [Live Demo](https://e-krisshak-frontend.vercel.app/login) |
+| **EasyResumes** (`resume-builder`) | Resume creation web application | React · HTML5 · CSS3 · JavaScript | [Live Demo](https://resume-builder-puce-beta.vercel.app/) |
+| **Musicana** (`music-player`) | Browser-based music player website | HTML5 · CSS3 · JavaScript | [Live Demo](https://music-player-beta-orcin.vercel.app/) |
+| **TextUtils** (`text-utils`) | Text utility & formatting web tool | React · HTML5 · CSS3 · JavaScript | [Live Demo](https://text-utils-vert.vercel.app/) |
 
 ---
 
@@ -272,7 +271,7 @@ npm run preview
 <div align="center">
   <br />
 
-  <sub>Crafted with ❤️ by <strong>Asmita</strong></sub>
+  <h4>Crafted with ❤️ by <strong>Asmita</strong></h4>
 
   <br /><br />
 
