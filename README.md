@@ -170,37 +170,7 @@ A snapshot of projects built and deployed on **Vercel**:
 - 🧠 **Data Structures & Algorithms** — *Accenture*
 - 💻 **Full Stack Web Development Internship** — *GenzEducateWing*
 - 🎨 **Front End Web Development Internship** — *Coding Raja*
-
-<details>
-  <summary><strong>View all 21 certifications &amp; workshops</strong></summary>
-
-  <br />
-
-  | # | Credential | Issuer |
-  | :-: | :--- | :--- |
-  | 1 | Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle |
-  | 2 | Node.js — Master the Fundamentals | Scaler |
-  | 3 | Cyber Hygiene | MeitY |
-  | 4 | Data Structures and Algorithms | Accenture |
-  | 5 | Full Stack Web Development Internship (2 Months) | GenzEducateWing |
-  | 6 | Front End Web Development Internship (1 Month) | Coding Raja |
-  | 7 | TCS iON CareerEdge — Young Professional | TCS |
-  | 8 | Women & AI | Dell |
-  | 9 | How To Get A Job | UNICEF |
-  | 10 | Career Guidance Webinar | SkillDunia |
-  | 11 | Career Development Workshop & Recruitment Drive | IREED |
-  | 12 | Understanding SEO | WhiteBoard Labs |
-  | 13 | Master Full Stack Development | GreatLearning |
-  | 14 | Artificial Intelligence Fundamentals | GreatLearning |
-  | 15 | Introduction to Machine Learning | GreatLearning |
-  | 16 | Python for Data Analysis | GreatLearning |
-  | 17 | Data Visualization in PowerBI | GreatLearning |
-  | 18 | Data Structures | GreatLearning |
-  | 19 | ChatGPT | GreatLearning |
-  | 20 | Excel for Beginners | GreatLearning |
-  | 21 | Web Development | GreatLearning |
-
-</details>
+- and others ...
 
 ---
 
