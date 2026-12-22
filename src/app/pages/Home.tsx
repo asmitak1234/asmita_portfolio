@@ -467,7 +467,7 @@ export function Home() {
       {/* Education & Resume Section */}
       <section id="education" className="py-6 md:py-18 relative overflow-hidden">
         <div
-          className="absolute inset-0 pointer-events-none opacity-[0.3] dark:opacity-[0.12] bg-[linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:100%_40px]"
+          className="absolute inset-y-0 left-2 sm:left-8 lg:left-16 w-[5px] border-x border-rose-500/50 dark:border-rose-400/20 pointer-events-none"
           style={{
             maskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
             WebkitMaskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
